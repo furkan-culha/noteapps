@@ -43,8 +43,8 @@ Projeyi yerel bilgisayarında çalıştırmak için aşağıdaki adımları izle
 **1. Depoyu klonla**
 
 ```bash
-git clone https://github.com/furkan-culha/Noteapps.git
-cd Noteapps
+git clone https://github.com/furkan-culha/noteapps.git
+cd noteapps
 ```
 
 **2. Bağımlılıkları yükle**
